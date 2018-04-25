@@ -23,6 +23,12 @@ ReaPerLang v1.05
   ![Line to Line](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/line2line.gif)
 
 
+## インストール/アンインストール
+
+  インストーラーはない。単に直接実行すれば使える。  
+  アンインストールも、単にフォルダごと削除すれば良い。
+
+
 ## 必要なもの
 
 + ReaPerLang (`exe/ReaPerLang.exe`)
@@ -39,12 +45,6 @@ ReaPerLang v1.05
 + `_*_lng_new` ファイル (最適化された LangPack ファイル)
 + `_*_lng_missing` ファイル
 + `_*_tmpl_crr` ファイル
-
-
-## インストール/アンインストール
-
-  インストーラーはない。単に直接実行すれば使える。  
-  アンインストールも、単にフォルダごと削除すれば良い。
 
 
 ## モード
@@ -103,6 +103,12 @@ ReaPerLang v1.05
   ![Line to Line](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/line2line.gif)
 
 
+## Install/Uninstall
+
+  No installers.  
+  Just use directly or delete its folder.
+
+
 ## Requirement
 
 + ReaPerLang (`exe/ReaPerLang.exe`)
@@ -119,12 +125,6 @@ All are `*.txt`, UTF-8.
 + A `_*_lng_new` file (Optimized LangPack file)
 + A `_*_lng_missing` file
 + A `_*_tmpl_crr` file
-
-
-## Install/Uninstall
-
-  No installers.  
-  Just use directly or delete its folder.
 
 
 ## Modes
