@@ -33,8 +33,9 @@ ReaPerLang v1.05
 + 古い template ファイル (「お帰りなさいモード」のみ)
 
 
-## 得られるもの (`*.txt`、UTF-8 )
+## 得られるもの
 
+全て `*.txt`、UTF-8。  
 + `_*_lng_new` ファイル (最適化された LangPack ファイル)
 + `_*_lng_missing` ファイル
 + `_*_tmpl_crr` ファイル
@@ -116,8 +117,9 @@ The following must be `*.txt`, UTF-8 and placed in the same path as ReaPerLang.
 + Older template file ("repeater mode" only)
 
 
-## Outputs (`*.txt`、UTF-8 )
+## Outputs
 
+All are `*.txt`, UTF-8.  
 + A `_*_lng_new` file (Optimized LangPack file)
 + A `_*_lng_missing` file
 + A `_*_tmpl_crr` file
