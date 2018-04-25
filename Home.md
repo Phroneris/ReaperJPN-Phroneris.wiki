@@ -29,7 +29,7 @@ ver 5.70.002
    解凍したフォルダの中にある `JPN_Phroneris.ReaperLangPack` というファイルが、まさに日本語化パッチのファイルです。  
    こいつを REAPER に適用してやります。  
    
-   ![Langpack Icon](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
+   ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
 
    1. パッチのアイコンがなんかTシャツみたいなのになっている場合  
       ダブルクリックすれば自動で REAPER が起動してそのまま適用されます。  
@@ -50,6 +50,8 @@ ver 5.70.002
    （日本語なら `オプション (O)` → `設定 (P)...` → `一般` → `一般設定` → `言語 (L):` にて）、  
    ドロップダウンリストから「日本語（森）」を選択してください。  
    その後 `OK` で環境設定を閉じ、改めて REAPER を再起動してください。  
+
+   ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/pref.png)
 
 
 
