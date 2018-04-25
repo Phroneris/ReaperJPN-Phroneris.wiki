@@ -1,1 +1,1 @@
-[Top に戻る](#start-of-content)
+[Top](#start-of-content)
