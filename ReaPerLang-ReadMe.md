@@ -41,14 +41,10 @@ ReaPerLang v1.05
 + `_*_tmpl_crr` ファイル
 
 
-## インストール
+## インストール/アンインストール
 
-  インストーラーはない。単に直接実行すれば使える。
-
-
-## アンインストール
-
-  単にフォルダごと削除すれば良い。
+  インストーラーはない。単に直接実行すれば使える。  
+  アンインストールも、単にフォルダごと削除すれば良い。
 
 
 ## モード
@@ -125,14 +121,10 @@ All are `*.txt`, UTF-8.
 + A `_*_tmpl_crr` file
 
 
-## Install
+## Install/Uninstall
 
-  No installers. Just use directly.
-
-
-## Uninstall
-
-  Just delete.
+  No installers.  
+  Just use directly or delete its folder.
 
 
 ## Modes
