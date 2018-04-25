@@ -173,7 +173,7 @@ All are `*.txt`, UTF-8.
 
 ----
 
-## ビルド (build)
+## ビルド (Build)
 
 + Windows 7 Professional 64bit
 + Strawberry Perl (64-bit) 5.24.0.1-64bit
