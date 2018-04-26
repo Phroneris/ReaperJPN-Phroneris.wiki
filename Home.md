@@ -1,13 +1,13 @@
 
 製品版REAPER日本語化パッチ（森）  
-ver 5.70.002
+ver 5.80.001
 ====
 
 
 ## 説明
 
 「製品版REAPER日本語化パッチ（森）」は、DAW ソフト [REAPER][1] の**製品版**を日本語化するパッチです。**製品版**をです。  
-このパッチのバージョンは ver 5.70.002 、対応する REAPER のバージョンは ver 5.70 ら辺です。  
+このパッチのバージョンは ver 5.80.001 、対応する REAPER のバージョンは ver 5.80 ら辺です。  
 導入・適用の方法についてはすぐ下の「使い方」を、諸注意や問題解決については更に下の「Q&A」をご覧ください。  
 ※ 作者の環境の都合上、たいていの記述は Windows 7 準拠のものとなります。参考程度にどうぞ。  
 
@@ -29,7 +29,7 @@ ver 5.70.002
    解凍したフォルダの中にある `JPN_Phroneris.ReaperLangPack` というファイルが、まさに日本語化パッチのファイルです。  
    こいつを REAPER に適用してやります。  
 
-   ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
+   ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/master/img/icon.png)
 
    1. パッチのアイコンがなんかTシャツみたいなのになっている場合  
       ダブルクリックすれば自動で REAPER が起動してそのまま適用されます。  
@@ -51,7 +51,7 @@ ver 5.70.002
    ドロップダウンリストから「日本語（森）」を選択してください。  
    その後 `OK` で環境設定を閉じ、改めて REAPER を再起動してください。  
 
-   ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/pref.png)
+   ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/master/img/pref.png)
 
 
 
