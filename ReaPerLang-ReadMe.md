@@ -56,7 +56,7 @@ ReaPerLang v1.05
 ### 「お帰りなさいモード」
 + 過去にこのツールで適応させた LangPack を、更に最新の状態へアップデートしたい人用。
 + 適応後もオプション翻訳行が保持される。  
-+ 使用に際して、LangPack ファイルと最新の template ファイルだけでなく、かつてこのツールの使用時に最新版として利用した古い template ファイル (https://landoleet.org/i8n/ からダウンロードしたままのもの) も必要になる。
++ 使用に際して、LangPack ファイルと最新の template ファイルだけでなく、かつてこのツールの使用時に最新版として利用した古い template ファイル ([ここ](https://forum.cockos.com/showpost.php?p=860566&postcount=1)からダウンロードしたままのもの) も必要になる。
 
 
 ## 諸注意
@@ -132,8 +132,7 @@ All are `*.txt`, UTF-8.
 ### "Repeater mode"
 + For those who want to update a LangPack file which had been adapted by this tool ever and have been translated manually further.
 + Optional translations will be preserved even after processing.
-+ To use this mode, you need not only an old LangPack and the newest template, but also an old template file(※) used on previous conversion.  
-  (※ as downloaded in https://landoleet.org/i8n/)
++ To use this mode, you need not only an old LangPack and the newest template, but also an old template file (just as downloaded [here](https://forum.cockos.com/showpost.php?p=860566&postcount=1)) used on previous conversion.  
 
 
 ## Tips
