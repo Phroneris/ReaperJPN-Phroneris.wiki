@@ -3,8 +3,17 @@
 ver 5.80.001
 ====
 
+目次
+* [概要](#概要)
+* [使い方](#使い方)
+* [トラブルシューティング](#トラブルシューティング)
+* [Q&A（一般）](#qa一般)
+* [Q&A（このパッチの開発について）](#qaこのパッチの開発について)
+* [その他](#その他)
+----
 
-## 説明
+
+## 概要
 
 「製品版REAPER日本語化パッチ（森）」は、DAW ソフト [REAPER][1] の**製品版**を日本語化するパッチです。**製品版**をです。  
 このパッチのバージョンは ver 5.80.001 、対応する REAPER のバージョンは ver 5.80 ら辺です。  
@@ -29,7 +38,7 @@ ver 5.80.001
    解凍したフォルダの中にある `JPN_Phroneris.ReaperLangPack` というファイルが、まさに日本語化パッチのファイルです（拡張子を非表示にしている場合は `JPN_Phroneris` と表示されることもあります）。  
    こいつを REAPER に適用してやります。  
 
-   ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/master/img/icon.png)
+   ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
 
    この説明書で「パッチ」とか「パッチファイル」とか書かれている部分は、全て他ならぬこのファイルのことを指しています。  
 
@@ -42,18 +51,18 @@ ver 5.80.001
    適用すると「Install language pack?」というタイトルのダイアログが出るので、`OK` を押し、その後「Language pack installed」というタイトルのダイアログが出れば適用完了です。  
    **※ 適用できずに「Error installing language pack!」と出た場合、下の[トラブルシューティング](#トラブルシューティング)をご覧ください。**  
 
-4. 再起動  
+1. 再起動  
    REAPER を再起動すれば、もう日本語になっているはずです。  
    お疲れ様でした。  
 
-5. REAPER の言語を手動設定  
+1. REAPER の言語を手動設定  
    万が一上記の作業を終えても REAPER が自動的に日本語表示にならない場合、REAPER を再起動した後に環境設定から言語を手動で選択します。  
-   `Options` → `Preferences...` → `General` → `General settings` → `Language:` にて  
-   （日本語なら `オプション (O)` → `設定 (P)...` → `一般` → `一般設定` → `言語 (L):` にて）、  
+   `Options` → `Preferences` → `General` → `General settings` → `Language` にて  
+   （日本語なら `オプション` → `設定` → `一般` → `一般設定` → `言語` にて）、  
    ドロップダウンリストから「日本語（森）」を選択してください。  
    その後 `OK` で環境設定を閉じ、改めて REAPER を再起動してください。  
 
-   ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/master/img/pref.png)
+   ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/pref.png)
 
 
 
@@ -66,28 +75,27 @@ ver 5.80.001
 もしこれら以外の方法でエラーに勝利した方がいれば、参考にしたいので是非ご連絡ください。  
 
 
-### REAPER を管理者として起動してからパッチを適用
+### REAPER を管理者として実行してからパッチを適用
 
-他の OS ではどうなのか知りませんが、Windows で困った時にはソフトを右クリック→「管理者として起動」すると上手くいくことがあります。  
+他の OS ではどうなのか知りませんが、Windows で困った時にはソフトを右クリック→ `管理者として実行` すると上手くいくことがあります。  
 ただしその場合は、起動した REAPER に対してパッチを適用する時に、ドラッグ＆ドロップではなくダブルクリックを行いましょう。  
-Windows の仕様で、管理者として起動したソフトへのドラッグ＆ドロップは不可能らしいです（低い権限から高い権限への書き込みになるからだとかなんとか）。  
+Windows の仕様で、管理者として実行したソフトへのドラッグ＆ドロップは不可能らしいです（低い権限から高い権限への書き込みになるからだとかなんとか）。  
 
-![管理者として起動するメニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/admin.png)
+![管理者として実行するメニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/admin.png)
 
 
 ### REAPER のリソースフォルダの「LangPack」フォルダにパッチファイルを直接置く
 
-リソースフォルダにアクセスするには、REAPER を起動し、  
-`Options` → `Show REAPER resource path in explorer/finder...` を選択します  
-（日本語なら `オプション (O)` → `REAPER のリソースフォルダを開く (R)...` です）。  
-そこの「LangPack」フォルダにパッチファイルを直接置いて、REAPER を再起動してみてください。  
+まず REAPER を起動し、`Options` → `Show REAPER resource path in explorer/finder` を選択します  
+（日本語なら `オプション` → `REAPER のリソースフォルダを開く` です）。  
+そうすると REAPER のリソースフォルダを開くことができますので、そこの「LangPack」フォルダにパッチファイルを直接置いて、改めて手順 4 と 5（REAPER の再起動、言語の手動設定）を行ってください。  
 
 ![リソースフォルダ画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/rsc.png)
 
 
 ### REAPER をポータブルインストールして試す
 
-REAPER には通常インストールの他に、ポータブルインストールというモードも用意されています。  
+上級者向けの話ですが、REAPER には通常インストールの他にポータブルインストールというモードも用意されています。  
 これは「REAPER を動作させる全てのファイルが単一のフォルダ内で完結するようになる」というもので、例えば USB フラッシュメモリに REAPER そのものを入れて持ち歩くようなことができます。  
 また、ポータブル版は設定などの環境のリセットが簡単に行えるので、例えば複雑なカスタマイズを試したい場合、まずはポータブル版で挙動を確かめてから通常版にも適用する、といった使い方ができるため大変便利です。  
 ただし、ポータブルインストールではファイル拡張子の関連付けが行われないため、そこは要注意です。  
