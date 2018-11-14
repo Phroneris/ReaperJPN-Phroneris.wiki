@@ -1,5 +1,5 @@
 [パッチの ReadMe](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki)
-+ [説明](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#説明)
++ [概要](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#概要)
 + [使い方](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#使い方)
 + [トラブルシューティング](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#トラブルシューティング)
 + [Q&A（一般）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qa一般)
