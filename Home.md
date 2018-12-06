@@ -94,7 +94,7 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 
 ![リソースフォルダ画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/rsc.png)
 
-リソースフォルダ内にある「LangPack」フォルダを開いて、そこにパッチファイルを直接置いてください。  
+リソースフォルダ内にある「LangPack」フォルダを開いて、その中にパッチファイルを直接置いてください。  
 その後、改めて手順 4 と 5（REAPER の再起動、言語の手動設定）を行ってください。  
 
 
