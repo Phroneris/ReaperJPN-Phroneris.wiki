@@ -1,5 +1,5 @@
 
-ReaPerLang v1.05
+ReaPerLang v1.06
 ====
 
 ![Demo](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/demo.gif)
@@ -57,6 +57,11 @@ ReaPerLang v1.05
 + 過去にこのツールで適応させた LangPack を、更に最新の状態へアップデートしたい人用。
 + 適応後もオプション翻訳行が保持される。  
 + 使用に際して、LangPack ファイルと最新の template ファイルだけでなく、かつてこのツールの使用時に最新版として利用した古い template ファイル ([ここ](https://forum.cockos.com/showpost.php?p=860566&postcount=1)からダウンロードしたままのもの) も必要になる。
+
+
+## `missing` ファイル用オプション
++ 失われた翻訳行の無いセクションを残すか消すか選べる。  
+  "No" (残さない、つまり消す) を推奨。  
 
 
 ## 諸注意
@@ -134,6 +139,10 @@ All are `*.txt`, UTF-8.
 + Optional translations will be preserved even after processing.
 + To use this mode, you need not only an old LangPack and the newest template, but also an old template file (just as downloaded [here](https://forum.cockos.com/showpost.php?p=860566&postcount=1)) used on previous conversion.  
 
+
+## Opsion for `missing` file
++ You can select whether to keep or remove sections that have no obsolete entries.  
+  "No" (don't keep, that is, remove) is recommended.  
 
 ## Tips
 
