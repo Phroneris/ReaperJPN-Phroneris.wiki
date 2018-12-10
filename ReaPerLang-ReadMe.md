@@ -164,7 +164,7 @@ All are `*.txt`, UTF-8.
 + Windows 7 Professional 64bit
 + Strawberry Perl (64-bit) 5.24.0.1-64bit
 + PAR::Packer 1.035
-+ `exe/buildexe.bat`
++ `/source/buildexe.bat`
 
 ## ライセンス (License)
 
