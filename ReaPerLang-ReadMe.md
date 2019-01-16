@@ -28,7 +28,7 @@ ReaPerLang v1.06
 
 ## 必要なもの
 
-+ ReaPerLang (`exe/ReaPerLang.exe`)
++ ReaPerLang (`ReaPerLang.exe`)
 
 以下は `*.txt` ファイル、UTF-8 形式とし、ReaPerLang と同じフォルダに置く。
 + LangPack ファイル
@@ -108,7 +108,7 @@ Just execute directly or delete its folder.
 
 ## Requirement
 
-+ ReaPerLang (`exe/ReaPerLang.exe`)
++ ReaPerLang (`ReaPerLang.exe`)
 
 The following must be `*.txt`, UTF-8 and placed in the same path as ReaPerLang.
 + LangPack file
