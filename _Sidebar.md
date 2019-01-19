@@ -5,25 +5,3 @@
 + [Q&A（一般）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qa一般)
 + [Q&A（このパッチの開発について）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qaこのパッチの開発について)
 + [その他](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#その他)
----
-[ReaPerLang ReadMe](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe)
-+ 日本語
-  - [概要](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#概要)
-  - [使う理由](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#使う理由)
-  - [インストール/アンインストール](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#インストールアンインストール)
-  - [必要なもの](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#必要なもの)
-  - [得られるもの](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#得られるもの)
-  - [モード](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#モード)
-  - [諸注意](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#諸注意)
-+ English
-  - [Overview](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#overview)
-  - [Why ReaPerLang?](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#why-reaperlang)
-  - [Install/Uninstall](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#installuninstall)
-  - [Requirement](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#requirement)
-  - [Outputs](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#outputs)
-  - [Modes](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#modes)
-  - [Tips](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#tips)
-+ [ビルド (Build)](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#ビルド-build)
-+ [ライセンス (License)](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#ライセンス-license)
-+ [作者 (Author)](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe#作者-author)
-
