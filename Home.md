@@ -19,12 +19,12 @@ ver 5.965.001
 
 
 1. ダウンロード  
-   メインページの右上にある `Clone or download` → `Download ZIP` から丸ごとダウンロードします。  
-   あるいは [OneDrive][0] や [REAPER Stash][0.1] から、余計なもの無しのダウンロードも可能です。  
+   [OneDrive](https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack) や [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip) から、zip ファイルをダウンロードします。  
+   ※ 一応、GitHub のメインページ右にある `Clone or download` → `Download ZIP` からリポジトリを丸ごとダウンロードすることもできますが、現在はオススメできません。  
 
 1. zip ファイルを解凍  
    ダウンロードした zip ファイルを、適当な解凍ソフトで解凍します。  
-   [Lhaplus][4] でいいんじゃないでしょうか。  
+   [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/) でいいんじゃないでしょうか。  
 
 1. REAPER へ適用  
    解凍したフォルダの中にある `JPN_Phroneris.ReaperLangPack` というファイルが、まさに日本語化パッチのファイルです（拡張子を非表示にしている場合は `JPN_Phroneris` と表示されることもあります）。  
@@ -132,7 +132,7 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 
 **A.** ありません。  
 もちろんそういう場所に置いて実行しても構いませんが、基本的にはどこに置いても変わらないはずです。  
-[Jamuobasan 氏の REAPER v0.999 用パッチ][2.1]ではその必要がありましたが、私のは方式が全く違うものです。  
+[Jamuobasan 氏の REAPER v0.999 用パッチ](http://freedtm.3rin.net/daw%E7%B4%B9%E4%BB%8B/reaper%200.999)ではその必要がありましたが、私のは方式が全く違うものです。  
 
 
 ### Q. 対応のバージョンではない製品版 REAPER にこのパッチをあてても大丈夫？
@@ -172,19 +172,19 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 初公開時点では実質的に元のものとほぼ同じパッチでしたが、少しずつ翻訳が進んでいます。  
 
 
-### Q. GitHub 版の `old` フォルダと `tool` フォルダは何？
+### Q. `ReaPerLang` フォルダは何？
 
-**A.** 普通に最新の日本語化パッチだけが欲しい人には全く無用です。  
-`old` フォルダには、過去のパッチファイルを残してあります。  
-`tool` の方は、上述の「独自ツール」である [ReaPerLang](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki/ReaPerLang-ReadMe) とその使用後の成果物を置いています。  
+**A.** 普通に最新の日本語化パッチだけが欲しい人には全く無用な、上述の「独自ツール」こと [ReaPerLang](https://github.com/Phroneris/ReaPerLang) です。  
 バージョンのすり合わせには[公式マージツール][1.2]が既に存在するのですが、それによって作られるパッチファイルの中身が見づらく感じたために開発したものです。  
 しかし公式ツールも当時より進化してきたので、私のツールの価値は少し下がっています。  
+※ かつては同じリポジトリ内に `tool` フォルダとして同梱していましたが、現在はサブモジュールに分離しました。  
+zip ファイルのダウンロードや clone 操作は他のファイルと同様にはできませんので、別途ダウンロードしたり、再帰的 clone をしたりして対応してください。  
 
 
 ### Q. 翻訳や開発に協力したい
 
 **A.** 是非。  
-簡易なツッコミ所程度なら、[Issues](https://github.com/Phroneris/ReaperJPN-Phroneris/issues) から新規 Issue を立てることでご連絡いただけます。  
+簡易なツッコミ所程度なら、[Issues](https://github.com/Phroneris/ReaperJPN-Phroneris/issues) から新規 Issue（問題報告トピック）を立てることでご連絡いただけます。  
 より本格的に手を入れるなら、パッチはただのテキストファイルですので Fork（複製）して編集して Pull Request を下さい。  
 GitHub の使い方なんてわかんねーよと思うかもしれませんが、私もわかんねーので安心してください。  
 
@@ -219,14 +219,10 @@ GitHub の使い方なんてわかんねーよと思うかもしれませんが�
 * 後正面 - [ポジティブ・アレルギー REAPER：センド画面の見切れ問題がVer5でついに解決][3]
 
 
-[0]: https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack
-[0.1]: http://stash.reaper.fm/v/27131/JPN_Phroneris.zip
 [1]: http://www.reaper.fm/
 [1.2]: http://www.reaper.fm/langpack/index.php#langpack_dev
 [1.5]: http://www.reaper.fm/langpack/
 [2]: https://github.com/chiepomme/REAPERJapanesePatcher
-[2.1]: http://freedtm.3rin.net/daw%E7%B4%B9%E4%BB%8B/reaper%200.999
 [3]: http://positiveallergy.blog50.fc2.com/blog-entry-723.html
-[4]: https://forest.watch.impress.co.jp/library/software/lhaplus/
 
 
