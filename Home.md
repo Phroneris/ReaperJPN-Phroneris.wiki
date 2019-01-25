@@ -19,8 +19,12 @@ ver 5.965.001
 
 
 1. ダウンロード  
-   [OneDrive](https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack) や [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip) から、zip ファイルをダウンロードします。  
-   ※ 一応、GitHub のメインページ右にある `Clone or download` → `Download ZIP` からリポジトリを丸ごとダウンロードすることもできますが、現在はオススメできません。  
+   以下のどれかから最新の zip ファイルをダウンロードします。どれもモノは同じです。  
+     + [GitHub releases](https://github.com/Phroneris/ReaperJPN-Phroneris/releases)
+     + [OneDrive](https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack)
+     + [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip)
+
+   ※ [トップページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の右の `Clone or download` → `Download ZIP` は非推奨です。
 
 1. zip ファイルを解凍  
    ダウンロードした zip ファイルを、適当な解凍ソフトで解凍します。  
@@ -32,7 +36,7 @@ ver 5.965.001
 
    ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
 
-   この説明書で「パッチ」とか「パッチファイル」とか書かれている部分は、全て他ならぬこのファイルのことを指しています。  
+   今読んでいるこの説明書では、他ならぬこのファイルのことを「パッチ」とか「パッチファイル」とか表現しています。  
 
    1. パッチのアイコンがなんかTシャツみたいなのになっている場合  
       ダブルクリックすれば自動で REAPER が起動してそのまま適用されます。  
@@ -172,13 +176,12 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 初公開時点では実質的に元のものとほぼ同じパッチでしたが、少しずつ翻訳が進んでいます。  
 
 
-### Q. `ReaPerLang` フォルダは何？
+### Q. このリポジトリにある `ReaPerLang` フォルダは何？ 配布 zip には入ってないけど…。
 
 **A.** 普通に最新の日本語化パッチだけが欲しい人には全く無用な、上述の「独自ツール」こと [ReaPerLang](https://github.com/Phroneris/ReaPerLang) です。  
 バージョンのすり合わせには[公式マージツール][1.2]が既に存在するのですが、それによって作られるパッチファイルの中身が見づらく感じたために開発したものです。  
 しかし公式ツールも当時より進化してきたので、私のツールの価値は少し下がっています。  
-※ かつては同じリポジトリ内に `tool` フォルダとして同梱していましたが、現在はサブモジュールに分離しました。  
-zip ファイルのダウンロードや clone 操作は他のファイルと同様にはできませんので、別途ダウンロードしたり、再帰的 clone をしたりして対応してください。  
+※ かつては同じリポジトリ内に `tool` フォルダとして同梱していましたが、現在はサブモジュールに分離しました。clone する場合は再帰的にやってください。  
 
 
 ### Q. 翻訳や開発に協力したい
