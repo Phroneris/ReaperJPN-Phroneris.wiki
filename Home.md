@@ -8,7 +8,7 @@ ver 5.965.001
 ## 概要
 
 「製品版REAPER日本語化パッチ（森）」は、DAW ソフト [REAPER][1] の**製品版**を日本語化するパッチです。**製品版**をです。  
-このパッチのバージョンは ver 5.965.001 、対応する REAPER のバージョンは ver 5.965 ら辺です。  
+このパッチのバージョンは ver 5.965.001 です。対応する REAPER のバージョンは ver 5.965 ですが、**その付近の他のバージョンでも全然大丈夫**です。  
 導入・適用の方法についてはすぐ下の「使い方」を、諸注意や問題解決については更に下の「Q&A」をご覧ください。  
 ※ 作者の環境の都合上、たいていの記述は Windows 7 準拠のものとなります。参考程度にどうぞ。  
 
@@ -24,19 +24,19 @@ ver 5.965.001
      + [OneDrive](https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack)
      + [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip)
 
-   ※ [トップページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の右の `Clone or download` → `Download ZIP` は非推奨です。
+   ※ [GitHubメインページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の右の `Clone or download` → `Download ZIP` は非推奨です。
 
 1. zip ファイルを解凍  
    ダウンロードした zip ファイルを、適当な解凍ソフトで解凍します。  
    [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/) でいいんじゃないでしょうか。  
 
 1. REAPER へ適用  
-   解凍したフォルダの中にある `JPN_Phroneris.ReaperLangPack` というファイルが、まさに日本語化パッチのファイルです（拡張子を非表示にしている場合は `JPN_Phroneris` と表示されることもあります）。  
-   こいつを REAPER に適用してやります。  
+   解凍したフォルダの中にある `JPN_Phroneris` というファイルが、まさに日本語化パッチのファイルです（拡張子を表示する設定にしている場合は `JPN_Phroneris.ReaperLangPack` と表示されることもあります）。
 
    ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
 
    今読んでいるこの説明書では、他ならぬこのファイルのことを「パッチ」とか「パッチファイル」とか表現しています。  
+   こいつを REAPER に適用してやります。  
 
    1. パッチのアイコンがなんかTシャツみたいなのになっている場合  
       ダブルクリックすれば自動で REAPER が起動してそのまま適用されます。  
@@ -54,7 +54,7 @@ ver 5.965.001
 1. REAPER の言語を手動設定  
    万が一上記の作業を終えても REAPER が自動的に日本語表示にならない場合、REAPER を再起動した後に環境設定から言語を手動で選択します。  
    `Options` → `Preferences` → `General` → `General settings` → `Language` にて  
-   （日本語なら `オプション` → `設定` → `一般` → `一般設定` → `言語` にて）、  
+   （日本語なら `オプション` → `環境設定` → `一般` → `一般設定` → `言語` にて）、  
    ドロップダウンリストから「日本語（森）」を選択してください。  
 
    ![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/pref.png)
