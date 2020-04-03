@@ -3,5 +3,6 @@
 + [使い方](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#使い方)
 + [トラブルシューティング](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#トラブルシューティング)
 + [Q&A（一般）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qa一般)
++ [Q&A（文字や表示の問題について）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qa文字や表示の問題について)
 + [Q&A（このパッチの開発について）](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#qaこのパッチの開発について)
 + [その他](https://github.com/Phroneris/ReaperJPN-Phroneris/wiki#その他)
