@@ -22,9 +22,9 @@ ver 5.982.001
 
 1. ダウンロード  
    以下のどれかから最新の zip ファイルをダウンロードします。どれもモノは同じです。  
-     + メイン：
+     - メイン：
        - [GitHub releases](https://github.com/Phroneris/ReaperJPN-Phroneris/releases)
-     + ミラー：
+     - ミラー：
        - [OneDrive](https://1drv.ms/f/s!AhtRdcWiGWJDiVPQMxU5tVyBTN5V)
        - [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip)
 
@@ -35,9 +35,11 @@ ver 5.982.001
    [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/) でいいんじゃないでしょうか。  
 
 1. REAPER へ適用  
-   解凍したフォルダの中にある `JPN_Phroneris` というファイルが、まさに日本語化パッチのファイルです（拡張子を表示する設定にしている場合は `JPN_Phroneris.ReaperLangPack` と表示されることもあります）。
+   解凍したフォルダの中にある `JPN_Phroneris`（または `JPN_Phroneris.ReaperLangPack`）というファイルが、まさに日本語化パッチのファイルです。  
 
    ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
+
+   ※ WindowsでなくMacやLinuxをお使いの方は、同梱の `JPN_Phroneris-Mac_Linux.ReaperLangPack` をご利用ください。  
 
    今読んでいるこの説明書では、他ならぬこのファイルのことを「パッチ」とか「パッチファイル」とか表現しています。  
    こいつを REAPER に適用してやります。  
@@ -177,16 +179,16 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 
 ### Q. Linuxで日本語文字が盛大に文字化け/豆腐化する
 
-**A.** 少なくとも、言語パック側での解決は恐らく不可能です。  
+**A.** 今のところ、私の方での解決は恐らく不可能です。  
 特に豆腐化の場合、その原因はシステムフォント自体の日本語未対応によるものと思われるため、言語パック側で対処可能な範囲である文字エンコーディングや改行コードなどの工夫では恐らくどうにもできません。  
 となるとREAPERに使われるシステムフォントの変更方法が知りたくなるところですが、残念ながら私はそこまで踏み込んだことがありません。  
-一応、可能性があるのは以下の3つです。
+一応、可能性がある気がするのは以下の3つです。
 
 - REAPERの表示テーマはWALTERというツールを使って編集するらしいので、それを頑張っていじる。
 - REAPER内蔵の「テーマの開発・調整」にあるフォント指定の項目を頑張っていじる。
   - アクションを `theme` で検索すると、「テーマの開発・調整」を表示するアクションが出てきます。
   - なお、REAPER v6から追加された "Theme Adjuster"（未翻訳）には、フォント変更機能は無さそうです。
-- "REAPER for Linux" フォーラム https://forum.cockos.com/forumdisplay.php?f=52 で情報を集める。
+- ["REAPER for Linux" フォーラム](https://forum.cockos.com/forumdisplay.php?f=52)で情報を集める。
   - 英語です。
 
 何せ私がWindows以外の環境を持っていないので、検証に限界があることをお許しください。  
@@ -231,26 +233,26 @@ GitHub の使い方なんてわかんねーよと思うかもしれませんが�
 
 ### お約束、お願い
 
-* 自己責任でご利用ください。
-* 時々でいいので、このパッチの最新版をチェックしてください。  
+- 自己責任でご利用ください。
+- 時々でいいので、このパッチの最新版をチェックしてください。  
   パッチをメモ帳などのテキストエディタで開くとバージョンが書いてあります。
-* 何かあったら、**マジで**お気軽にご連絡ください。
+- 何かあったら、**マジで**お気軽にご連絡ください。
 
 
 ### 作者
 
 森の子リスのミーコの大冒険
-* http://phroneris.com/
-* https://twitter.com/Phroneris
-* phroneris@gmail.com
-* 配布ページ - https://github.com/Phroneris/ReaperJPN-Phroneris/tree/master
+- http://phroneris.com/
+- https://twitter.com/Phroneris
+- phroneris@gmail.com
+- 配布ページ - https://github.com/Phroneris/ReaperJPN-Phroneris/releases
 
 
 ### Thanks（敬称略）
 
-* Cockos - [REAPER][1] / [REAPER Language Packs][1.5]
-* ちえ - [REAPERJapanesePatcher][2]
-* 後正面 - [ポジティブ・アレルギー REAPER：センド画面の見切れ問題がVer5でついに解決][3]
+- Cockos - [REAPER][1] / [REAPER Language Packs][1.5]
+- ちえ - [REAPERJapanesePatcher][2]
+- 後正面 - [ポジティブ・アレルギー REAPER：センド画面の見切れ問題がVer5でついに解決][3]
 
 
 [1]: http://www.reaper.fm/
