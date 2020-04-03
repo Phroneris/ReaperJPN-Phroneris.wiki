@@ -128,7 +128,7 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 ### Q. REAPER v0.999（無料版）は？
 
 **A.** あんなもの使うな  
-（ P18 ~ 21、P50 参照→ http://niconare.nicovideo.jp/watch/kn2027 ）  
+（ P18 ~ 21、P50 参照→ https://seiga.nicovideo.jp/watch/mg419970 ）  
 
 
 ### Q. このパッチのために、あらかじめ導入が必須なものはある？
