@@ -23,7 +23,7 @@ ver 5.982.001
 1. ダウンロード  
    以下のどれかから最新の zip ファイルをダウンロードします。どれもモノは同じです。  
      + [GitHub releases](https://github.com/Phroneris/ReaperJPN-Phroneris/releases)
-     + [OneDrive](https://onedrive.live.com/redir?resid=436219A2C575511B!1235&authkey=!AAJZFy_cBzWtVwU&ithint=folder%2cReaperLangPack)
+     + [OneDrive](https://1drv.ms/f/s!AhtRdcWiGWJDiVPQMxU5tVyBTN5V)
      + [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip)
 
    ※ [GitHubメインページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の右の `Clone or download` → `Download ZIP` は非推奨です。
