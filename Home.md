@@ -44,7 +44,7 @@ OS 標準機能でも、[Lhaplus](https://forest.watch.impress.co.jp/library/sof
 
 ![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
 
-※ WindowsでなくMacやLinuxをお使いの方は、同梱の `JPN_Phroneris-Mac_Linux.ReaperLangPack` をご利用ください。
+※ Windows でなく Mac や Linux をお使いの方は、同梱の `JPN_Phroneris-Mac_Linux.ReaperLangPack` をご利用ください。
 
 今読んでいるこの説明書では、他ならぬこのファイルのことを「パッチ」とか「パッチファイル」とか表現しています。  
 こいつを REAPER に適用してやります。
@@ -196,7 +196,7 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 一応、中国語における[部分的な成功事例](https://forum.cockos.com/showthread.php?t=213856#post2061163)は存在するようです。  
 `libSwell.colortheme` というファイルの `default_font_face Arial` を `default_font_face NotoSans` に変更する、とのこと。
 
-他、可能性がある気がする方法は以下の通りです。
+他、解決の可能性がある気がする方法は以下の通りです。
 
 - REAPER の表示テーマは WALTER というツールを使って編集するらしいので、それを頑張っていじる。
 - REAPER 内蔵の「テーマの開発・調整」にあるフォント指定の項目を頑張っていじる。
