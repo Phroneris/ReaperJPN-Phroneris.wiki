@@ -32,7 +32,8 @@ ver 5.982.001
 
 1. zip ファイルを解凍  
    ダウンロードした zip ファイルを、適当な解凍ソフトで解凍します。  
-   [Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/) でいいんじゃないでしょうか。  
+   OS 標準機能でも、[Lhaplus](https://forest.watch.impress.co.jp/library/software/lhaplus/) や [7-Zip](https://sevenzip.osdn.jp/) でも、お好きなように…。  
+
 
 1. REAPER へ適用  
    解凍したフォルダの中にある `JPN_Phroneris`（または `JPN_Phroneris.ReaperLangPack`）というファイルが、まさに日本語化パッチのファイルです。  
