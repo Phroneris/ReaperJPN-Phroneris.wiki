@@ -28,7 +28,7 @@ ver 5.982.001
        - [OneDrive](https://1drv.ms/f/s!AhtRdcWiGWJDiVPQMxU5tVyBTN5V)
        - [REAPER Stash](http://stash.reaper.fm/v/27131/JPN_Phroneris.zip)
 
-   ※ [GitHubメインページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の右の `Clone or download` → `Download ZIP` は非推奨です。
+   ※ [GitHubメインページ](https://github.com/Phroneris/ReaperJPN-Phroneris)の緑色の `Code` → `Download ZIP` は非推奨です。
 
 1. zip ファイルを解凍  
    ダウンロードした zip ファイルを、適当な解凍ソフトで解凍します。  
