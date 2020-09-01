@@ -42,7 +42,7 @@ OS 標準機能でも、[Lhaplus](https://forest.watch.impress.co.jp/library/sof
 ### 3. REAPER へ適用
 解凍したフォルダの中にある `JPN_Phroneris`（または `JPN_Phroneris.ReaperLangPack`）というファイルが、まさに日本語化パッチのファイルです。
 
-![言語パッチのアイコン画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/icon.png)
+![言語パッチのアイコン画像](https://user-images.githubusercontent.com/9891867/91849007-5693d580-ec96-11ea-8f09-6872f4968268.png)
 
 ※ Windows でなく Mac や Linux をお使いの方は、同梱の `JPN_Phroneris-Mac_Linux.ReaperLangPack` をご利用ください。
 
@@ -72,7 +72,7 @@ REAPER を再起動すれば、もう日本語になっているはずです。
 （日本語なら `オプション` → `環境設定` → `一般` → `一般設定` → `言語` にて）、  
 ドロップダウンリストから「日本語（森）」を選択してください。
 
-![環境設定の言語選択メニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/pref.png)
+![環境設定の言語選択メニュー画像](https://user-images.githubusercontent.com/9891867/91849186-9ce93480-ec96-11ea-948a-ef025ae907dd.png)
 
 その後 `OK` で環境設定を閉じ、改めて REAPER を再起動してください。
 
@@ -92,7 +92,7 @@ REAPER を再起動すれば、もう日本語になっているはずです。
 
 他の OS ではどうなのか知りませんが、Windows で困った時にはソフトを右クリック→ `管理者として実行` すると上手くいくことがあります。
 
-![管理者として実行するメニュー画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/admin.png)
+![管理者として実行するメニュー画像](https://user-images.githubusercontent.com/9891867/91849213-a7a3c980-ec96-11ea-9860-459ad180f346.png)
 
 ただしその場合は、起動した REAPER に対してパッチを適用する際、ドラッグ＆ドロップ**ではなく**ダブルクリックで適用しましょう。  
 Windows の仕様で、管理者として実行したソフトへのドラッグ＆ドロップは不可能らしいです。  
@@ -105,7 +105,7 @@ Windows の仕様で、管理者として実行したソフトへのドラッグ
 （日本語なら `オプション` → `REAPER のリソースフォルダを開く` です）。  
 そうすると REAPER のリソースフォルダを開くことができます。
 
-![リソースフォルダ画像](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/img/rsc.png)
+![リソースフォルダ画像](https://user-images.githubusercontent.com/9891867/91849235-b12d3180-ec96-11ea-9031-1a195ec1a209.png)
 
 リソースフォルダ内にある「LangPack」フォルダを開いて、その中にパッチファイルを直接置いてください。  
 その後、改めて手順 4 と 5（REAPER の再起動、言語の手動設定）を行ってください。
